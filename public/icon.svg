@@ -1,0 +1,11 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="40" fill="#01411C"/>
+  <g transform="translate(40, 40) scale(0.5)">
+    <!-- Crossed Swords -->
+   <path d="M40 160L160 40M160 160L40 40" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    <!-- Crescent -->
+    <path d="M120 70C120 97.6142 97.6142 120 70 120C42.3858 120 20 97.6142 20 70C20 42.3858 42.3858 20 70 20C85.5 20 99.5 27 108.5 38C103 33 95.5 30 87 30C67.67 30 52 45.67 52 65C52 84.33 67.67 100 87 100C103 100 116.5 89 120 74" fill="white" transform="translate(45, 5) scale(0.8)"/>
+    <!-- Star -->
+    <path d="M100 20L106 38H125L109 49L115 67L100 56L85 67L91 49L75 38H94L100 20Z" fill="white" transform="translate(68, 5) scale(0.8)"/>
+  </g>
+</svg>
